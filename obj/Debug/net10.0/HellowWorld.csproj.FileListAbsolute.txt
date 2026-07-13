@@ -12,3 +12,4 @@ C:\Users\Isaac\Estudos\HellowWorld\obj\Debug\net10.0\refint\HellowWorld.dll
 C:\Users\Isaac\Estudos\HellowWorld\obj\Debug\net10.0\HellowWorld.pdb
 C:\Users\Isaac\Estudos\HellowWorld\obj\Debug\net10.0\HellowWorld.genruntimeconfig.cache
 C:\Users\Isaac\Estudos\HellowWorld\obj\Debug\net10.0\ref\HellowWorld.dll
+C:\Users\Isaac\Estudos\HellowWorld\obj\Debug\net10.0\HellowWorld.sourcelink.json
