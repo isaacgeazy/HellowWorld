@@ -1,6 +1,7 @@
 ﻿/* Praticando C# */
 
 using System.ComponentModel.DataAnnotations;
+using System.Reflection;
 using System.Text;
 /*
 Console.WriteLine("Olá Mundo!");
@@ -21,9 +22,27 @@ Console.WriteLine(
 );
 */
 
-/* gritador */
+/* gritador 
 
 Console.WriteLine("Digite algo ");
 string Digitado = Console.ReadLine();
 Console.Clear();
 Console.Write("Você gritou: " + Digitado.ToUpper());
+*/
+
+/*
+Console.Write("Digite seu nome: ");
+string nome = Console.ReadLine();
+Console.Write("Digite seu sobrenome: ");
+string sobrenome = Console.ReadLine();
+
+Console.WriteLine("Seu nome completo é: " + string.Concat(nome, " ", sobrenome) );
+Console.WriteLine("Seu nome de Catálogo é: " + string.Concat(sobrenome.ToUpper(), ", ", nome));
+*/
+
+/*
+Console.Write("Digite uma frase pra descubrir como o Cebolinha falaria: ");
+var frase = Console.ReadLine();
+Console.Clear();
+Console.Write(frase.Replace("r", "l"));
+*/
