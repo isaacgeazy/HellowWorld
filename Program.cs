@@ -1,6 +1,7 @@
 ﻿/* Praticando C# */
 
 using System.ComponentModel.DataAnnotations;
+using System.Net.Http.Headers;
 using System.Reflection;
 using System.Text;
 /*
@@ -45,4 +46,21 @@ Console.Write("Digite uma frase pra descubrir como o Cebolinha falaria: ");
 var frase = Console.ReadLine();
 Console.Clear();
 Console.Write(frase.Replace("r", "l"));
+*/
+
+/* Criança educada
+string MudarPalavra = "#@$%*!&";
+
+Console.Write("Digite uma frase: ");
+string conteudoMudado = Console.ReadLine();
+Console.WriteLine(conteudoMudado.Replace("tonto", MudarPalavra).Replace("bobo", MudarPalavra));
+*/
+
+/* MEME TO NERVOSO 
+string frase, mudarFrase;
+
+Console.Write("Digite uma frase: ");
+frase = Console.ReadLine();
+mudarFrase = frase.Substring(0, 10);
+Console.WriteLine(mudarFrase + "... NÃO, PERA.\nTô nervoso");
 */
